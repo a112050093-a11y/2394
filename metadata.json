@@ -1,0 +1,5 @@
+{
+  "name": "Ambient Weather",
+  "description": "A minimalist, immersive weather application featuring glassmorphism design, dynamic backgrounds, and bento-grid data visualization.",
+  "requestFramePermissions": []
+}
